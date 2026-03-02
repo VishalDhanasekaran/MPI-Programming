@@ -1,0 +1,2 @@
+Write an MPI program to MPI for searching a number in an array.
+
